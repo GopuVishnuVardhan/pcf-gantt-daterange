@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="GVV" constructor="GanttDateRange" version="1.0.0" display-name-key="GanttDateRange_DisplayName" description-key="GanttDateRange_Description" control-type="standard">
+    <property name="placeholder" display-name-key="placeholder_DisplayName" description-key="placeholder_Description" of-type="SingleLine.Text" usage="input" required="false" />
+    <resources>
+      <code path="index.ts" order="1" />
+    </resources>
+  </control>
+</manifest>
